@@ -24,7 +24,7 @@ h2{font-size:29px}li{position:relative;padding:20px 0 30px}
 input{appearance:none;-webkit-appearance:none;position:absolute;left:0;top:20px;margin:0;width:46px;height:46px;border:3px solid var(--ink);border-radius:0;background:#fff;cursor:pointer}
 input:checked{background:var(--ink)}input:checked::after{content:"✓";display:block;color:#fff;font:800 29px/40px Figtree,sans-serif;text-align:center}
 label{display:flex;align-items:center;min-height:46px;padding-left:60px;margin-bottom:14px;font-weight:800;font-size:22px;line-height:1.2;cursor:pointer}input:checked~label{text-decoration:line-through}
-li img{aspect-ratio:2/1;margin-bottom:12px}
+li img{aspect-ratio:2/1;margin-bottom:12px}li img.o{aspect-ratio:auto;height:auto}
 .go{display:flex;align-items:center;justify-content:center;min-height:52px;width:100%;margin-top:14px;padding:8px 14px;background:var(--ink);color:#fff;font-weight:800;text-align:center;text-decoration:none}
 .sw{display:flex;margin-bottom:12px}.sw button{flex:1;min-height:50px;background:#fff;font-weight:800}.sw [aria-pressed=true]{background:var(--ink);color:#fff}
 .ph{margin-top:14px;background:#fff;padding:14px 16px}.ph b{display:block;font-size:20px;line-height:1.35}
@@ -42,11 +42,11 @@ footer{padding:26px 0 40px;font-size:14px}footer p+p{margin-top:8px}
 <div data-o="a"><img src="img/wsm.jpg" alt="The Welcome Suica Mobile page"><p>Download Welcome Suica Mobile before your trip. You tap your phone at the gate, and it lasts 180 days.</p><a class="go" href="https://www.jreast.co.jp/multi/wsmlp/" target="_blank" rel="noopener">See the official page</a></div>
 <div data-o="b" hidden><img src="img/suica.jpg" alt="The red Welcome Suica card with white cherry blossoms"><p>The app is iPhone only for now. Buy the red Welcome Suica card when you land, at Haneda, Narita or a big JR station. It lasts 28 days.</p><a class="go" href="https://www.jreast.co.jp/en/multi/welcomesuica/purchase.html" target="_blank" rel="noopener">Where to buy it</a></div>
 <a class="lk" href="https://yukitchy.github.io/tokyo-train-guide/" target="_blank" rel="noopener"><img src="img/train.jpg" alt=""><span>My Tokyo train guide</span></a></li>
-<li><input type="checkbox" id="c2"><label for="c2">Get phone data</label><img src="img/ubigi.jpg" alt="Ubigi's Japan eSIM page"><p>An eSIM is the easiest way. Install it at home and it starts when you land. Some of my guests liked Ubigi. Your phone needs to be unlocked, and it's data only, so no phone number.</p><a class="go" href="https://cellulardata.ubigi.com/esim-japan/" target="_blank" rel="noopener">Look at Japan plans</a></li>
+<li><input type="checkbox" id="c2"><label for="c2">Get phone data</label><img class="o" src="img/ubigi.jpg" alt="Ubigi's Japan eSIM page"><p>An eSIM is the easiest way. Install it at home and it starts when you land. Some of my guests liked Ubigi. Your phone needs to be unlocked, and it's data only, so no phone number.</p><a class="go" href="https://cellulardata.ubigi.com/esim-japan/" target="_blank" rel="noopener">Look at Japan plans</a></li>
 </ul></div></section>
 <section class="b"><div class="w"><h2>When you land</h2><ul>
 <li><input type="checkbox" id="c3"><label for="c3">Learn one word: Sumimasen</label><p>It means “excuse me”. Say it first, then ask anything. People love to help, and many are just shy about their English.</p><p class="ph"><b>Sumimasen, toire wa doko desu ka?</b>Excuse me, where is the restroom?</p><button type="button" class="go" data-say="すみません、トイレはどこですか">Hear it</button></li>
-<li><input type="checkbox" id="c4"><label for="c4">Forget about tipping</label><img src="img/tip.jpg" alt="Japan's official travel guide page on tipping"><p>It isn't expected in cafés, restaurants, taxis or hotels. For a guide it's a kind extra, never a must.</p><a class="go" href="https://www.japan.travel/en/plan/tipping-in-japan/" target="_blank" rel="noopener">Read the official advice</a></li>
+<li><input type="checkbox" id="c4"><label for="c4">Forget about tipping</label><img class="o" src="img/tip.jpg" alt="Japan's official travel guide page on tipping"><p>It isn't expected in cafés, restaurants, taxis or hotels. For a guide it's a kind extra, never a must.</p><a class="go" href="https://www.japan.travel/en/plan/tipping-in-japan/" target="_blank" rel="noopener">Read the official advice</a></li>
 </ul></div></section>
 <section class="c"><div class="w"><h2>On the day</h2><ul>
 <li><input type="checkbox" id="c5"><label for="c5">Find me at Vie de France</label><div class="st">
